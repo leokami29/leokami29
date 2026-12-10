@@ -1,7 +1,7 @@
 <h1 align="center">Leonel Polanco Fernández</h1>
 
 <p align="center">
-  <b>Ingeniero de Sistemas · Desarrollador Full Stack · QA · Desarrollo asistido por IA</b><br>
+  <b>Ingeniero de Sistemas · Desarrollador Full Stack · QA</b><br>
   Barranquilla, Colombia
 </p>
 
@@ -15,12 +15,11 @@
 
 ## Sobre mí
 
-Soy Ingeniero de Sistemas (Universidad Simón Bolívar, 2023). Desarrollo y hago QA de productos web, con foco en frontend moderno, APIs y bases de datos relacionales. Me gusta llevar las ideas a producción y usar la IA como parte del flujo de trabajo, no como atajo.
+Soy Ingeniero de Sistemas (Universidad Simón Bolívar, 2023). Desarrollo y hago QA de productos web, con foco en frontend moderno, APIs y bases de datos relacionales. Me gusta llevar las ideas a producción.
 
 - **GBM, Software Specialist (desde ago. 2023).** Desarrollo en los productos digitales del Grupo ICE en Costa Rica (ICE, kolbi y el nuevo e-commerce del ICE): componentes nuevos en Angular, corrección de bugs, QA y accesibilidad, con Azure DevOps.
 - **Macut Tech, fundador (desde 2024).** Desarrollo web e identidad de marca para clientes.
 - **BaFut, producto propio.** Plataforma de partidos abiertos de fútbol, reserva de canchas y torneos en Barranquilla.
-- **Desarrollo asistido por IA.** Trabajo con agentes de Cursor, flujos multiagente y servidores MCP.
 
 ## Stack
 
@@ -51,6 +50,9 @@ Soy Ingeniero de Sistemas (Universidad Simón Bolívar, 2023). Desarrollo y hago
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+
+Integro herramientas de IA en mi flujo de trabajo para ganar productividad, manteniendo revisión de código y pruebas.
 
 ## Proyectos destacados
 
