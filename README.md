@@ -51,6 +51,7 @@ Soy Ingeniero de Sistemas (Universidad Simón Bolívar, 2023). Desarrollo y hago
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![Grok Bot](https://img.shields.io/badge/Grok%20Bot-000000?style=flat&logo=x&logoColor=white)
 
 Integro herramientas de IA en mi flujo de trabajo para ganar productividad, manteniendo revisión de código y pruebas.
 
